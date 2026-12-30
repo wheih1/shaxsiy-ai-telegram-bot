@@ -1,0 +1,18 @@
+# Dependencies & build cache
+node_modules/
+.wrangler/
+
+# Secrets & local runtime state (NEVER COMMIT!)
+.dev.vars
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+.pc-bridge-secret
+.pc-bridge-url
+.pc-bridge.pid
+*PASPORT*
+
+# OS files
+.DS_Store
+Thumbs.db

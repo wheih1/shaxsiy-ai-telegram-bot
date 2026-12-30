@@ -1,0 +1,28 @@
+# ============================================================================
+# SHAXSIY AI TELEGRAM BOT — MAXFIY O'ZGARUVCHILAR NAMUNASI
+# Lokal test uchun bu fayldan `.dev.vars` nomi bilan nusxa oling.
+# Production uchun `npx wrangler secret put <NOMI>` orqali kiriting.
+# ============================================================================
+
+# 1. Telegram Bot (@BotFather orqali olinadi)
+TELEGRAM_BOT_TOKEN=1234567890:AAExampleTelegramBotTokenHere
+
+# 2. Faqat sizning Telegram ID raqamingiz (botga /myid deb yozib bilib olishingiz mumkin)
+MY_TELEGRAM_ID=123456789
+
+# 3. Webhook va /setup sahifasini himoyalovchi ixtiyoriy maxfiy satr
+WEBHOOK_SECRET=whsec_replace_with_random_32_char_secret
+
+# 4. Google Gemini API Key (Google AI Studio `AIza...` yoki Vertex AI Express `AQ...`)
+GEMINI_API_KEY=AIzaSyExampleGeminiApiKeyHere
+
+# 5. Mahalliy Windows Kompyuter Ko'prigi maxfiy kaliti (`.pc-bridge-secret` fayliga ham aynan shuni yozing)
+PC_BRIDGE_SECRET=pcsec_replace_with_random_bridge_secret
+
+# 6. Notion integratsiyasi (A yoki B variantdan birini yoki ikkalasini kiriting):
+# Variant A — Oddiy Internal Integration Token:
+NOTION_API_KEY=ntn_example_internal_integration_token
+
+# Variant B — To'liq Notion Public OAuth 2.0 (avtomatik token yangilanishi va mustaqil Private sahifalar uchun):
+NOTION_OAUTH_CLIENT_ID=
+NOTION_OAUTH_CLIENT_SECRET=

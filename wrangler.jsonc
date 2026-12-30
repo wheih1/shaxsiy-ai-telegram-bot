@@ -1,0 +1,49 @@
+{
+  // Cloudflare Workers loyiha sozlamalari (24/7 Shaxsiy AI Telegram Bot + Kompyuter Ko'prigi)
+  "name": "shaxsiy-ai-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": true
+    }
+  },
+  "kv_namespaces": [
+    {
+      // `npx wrangler kv namespace create BOT_KV` buyrug'i orqali olingan ID ni yozing
+      "binding": "BOT_KV",
+      "id": "YOUR_KV_NAMESPACE_ID"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PC_BRIDGE",
+        "class_name": "PcBridgeDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1_pc_bridge",
+      "new_sqlite_classes": ["PcBridgeDO"]
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "vars": {
+    "NOTION_CALENDAR_DB_ID": "YOUR_NOTION_CALENDAR_DATABASE_ID",
+    "OWNER_NAME": "Foydalanuvchi",
+    "PC_BRIDGE_NAME": "primary-pc",
+    "WORKER_PUBLIC_ORIGIN": ""
+  }
+}

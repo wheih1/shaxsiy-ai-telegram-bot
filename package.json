@@ -1,0 +1,27 @@
+{
+  "name": "shaxsiy-ai-telegram-bot",
+  "version": "1.0.0",
+  "description": "24/7 Serverless Personal AI Telegram Assistant on Cloudflare Workers — Gemini Multimodal (Voice, Vision, PDF, 25 Function Calling tools), Notion OAuth 2.0 & CRM, Cron Reminders, and Zero-Port Windows PC Bridge via Durable Objects.",
+  "type": "module",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "telegram-bot",
+    "cloudflare-workers",
+    "durable-objects",
+    "gemini-ai",
+    "notion-api",
+    "ai-assistant",
+    "powershell",
+    "serverless",
+    "uzbek"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
